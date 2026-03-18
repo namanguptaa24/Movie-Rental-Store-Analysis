@@ -83,12 +83,11 @@ Relationships are optimized for performance using a **star schema approach**.
 ## 📸 Screenshots
 
 > ![actor_analysis](https://github.com/user-attachments/assets/c175e254-89ae-4590-af41-0fb8a170d2d8)
+> ![customer_insights](https://github.com/user-attachments/assets/0316de98-e35f-4165-ae8a-95ed8cce60ea)
+> ![geographic_analysis](https://github.com/user-attachments/assets/c6c94a60-90e6-47c0-b7ba-9aff14b7bb12)
+> ![revenue_examination](https://github.com/user-attachments/assets/ce6f7d5d-318f-4699-94bc-7035231cb4aa)
+> ![top_rentals](https://github.com/user-attachments/assets/5abb2398-3c3e-41ec-8e80-a617075d2639)
 
-
-* Actor Insights Dashboard
-* Customer Insights Dashboard
-* Revenue Overview
-* Geographic Analysis
 
 ---
 
