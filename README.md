@@ -82,7 +82,8 @@ Relationships are optimized for performance using a **star schema approach**.
 
 ## 📸 Screenshots
 
-> Add your screenshots here (recommended)
+> ![actor_analysis](https://github.com/user-attachments/assets/c175e254-89ae-4590-af41-0fb8a170d2d8)
+
 
 * Actor Insights Dashboard
 * Customer Insights Dashboard
